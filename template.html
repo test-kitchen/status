@@ -1,0 +1,49 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test Kitchen · Work in flight</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f3;color:#172e32;font:15px/1.5 system-ui}main{max-width:1210px;margin:auto;padding:4vw}header,nav,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #bbc9c5;padding-bottom:14px}small,footer,label{font-size:13px;color:#4d6465}header b,.tag{font:600 12px monospace;letter-spacing:1.3px;text-transform:uppercase}h1{font-size:clamp(31px,5vw,52px);letter-spacing:-.05em;margin:24px 0 16px}h2{font-size:20px;letter-spacing:-.025em;margin:8px 0}section{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}article,aside,details{background:white;border:1px solid #d8dfdb;border-radius:12px;padding:19px}article{border-top:4px solid var(--tone);display:flex;flex-direction:column}article p{margin:10px 0 16px;flex:1}a{color:#09635f;text-underline-offset:3px}button,input,select{font:inherit;color:inherit;border:1px solid #bdcbc8;border-radius:7px;background:white;padding:8px 12px;max-width:100%}button{cursor:pointer}button[aria-pressed=true]{background:#173d3e;color:white}strong{font-size:26px}nav{margin:24px 0 12px}aside{padding:0;overflow:hidden}.row{display:grid;grid-template-columns:1.45fr 2.2fr 1fr 1.3fr;gap:15px;padding:14px 18px;align-items:start;font-size:14px;overflow-wrap:anywhere}.row+.row{border-top:1px solid #e5eae7}.head{background:#e8eeeb;font-weight:600}.row small{display:block;margin-top:3px}.row a{font-weight:550;text-decoration:none}.row a:hover{text-decoration:underline}.bar{display:flex;height:7px;border-radius:4px;overflow:hidden;margin:9px 0}.pass{color:#126249}.fail{color:#a53223}.wait{color:#805000}.ci{font-weight:650}.ci small{font-weight:400}.ci a{color:inherit}details{margin-top:16px}summary{cursor:pointer;font-weight:600}.links{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px;margin:14px 0}footer{margin-top:20px}code{overflow-wrap:anywhere} @media(max-width:850px){section{grid-template-columns:1fr}.row{grid-template-columns:1fr 1fr}.head{display:none}.row>:nth-child(2){grid-row:2;grid-column:1/-1}.row>:last-child{grid-column:1/-1}nav>*{flex:1 1 auto}} 
+</style>
+<main><header><b>◩ &nbsp; Test Kitchen &nbsp; / &nbsp; Engineering</b><small id="stamp"></small></header>
+<h1>Work in flight</h1><section id="cards"></section>
+<nav aria-label="Filter pull requests"><button id="all" aria-pressed="true">All epics</button>
+<select id="filter" aria-label="Status"><option value="OPEN">Open PRs</option><option value="FAILURE">Failed checks</option><option value="NONE">No checks</option><option value="review">Review required · non-draft</option><option value="draft">Drafts</option><option value="done">Merged or closed</option></select>
+<input type="search" id="search" placeholder="Search repo, PR or check" aria-label="Search repo, PR or check"><small id="count" aria-live="polite"></small></nav>
+<aside id="list"></aside>
+<details><summary>Epic notes and source trackers · 15 Dec 2026</summary>
+<h2>Packer replacement</h2>
+Core <a href="https://github.com/test-kitchen/test-kitchen/pull/2160">#2160</a> merged shared packaging. The next proof is publication and clean-cache reimport using released components. The #2222 and #2223 descriptions report disposable Parallels, UTM and VirtualBox runs. Rock 5B+ evidence covers offline parity only. Catalogue delivery is a related workstream.
+<div id="pack" class="links"></div>
+<h2>Ruby 4 requirement</h2>
+<a href="https://github.com/test-kitchen/test-kitchen/issues/2167">#2167</a> still names #2168. That merged change retained Ruby 3.4. #2220 raises the host minimum. Agree Cinc timing, check remaining Workstation platforms and document the last Ruby 3 line. Kitchen Sync is tracked separately because issues are disabled. CI coverage alone does not establish a gem minimum.
+<h3>Ruby support issues · core and 37 ecosystem repositories</h3><div class="links" id="track"></div>
+<h3>Selected merged Ruby work</h3><div class="links" id="merged"></div>
+<h2>Upstream fixes</h2>External PRs by damacus selected for Workstation, plugin and transport relevance. Only kitchen-inspec and kitchen-vcenter are explicitly named in #2167. The vCenter candidate still needs a live run. Train, WinRM and Scaleway are adjacent work.
+</details>
+<footer>GitHub refreshes PR states hourly. The tracked PRs and epic notes are curated.<a href="https://github.com/test-kitchen/status/actions">Refresh history</a></footer></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+function link(url,label){return /^https:\/\//.test(url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+'</a>':esc(label)}
+const names=['Packer replacement','Ruby 4 requirement','Upstream fixes'], notes=['Start with core #2222, then #2223. Check the Docker stack together and verify released boxes across drivers.','Review core #2220. Coordinate the 5.0 release with Cinc and check plugin compatibility before raising the minimum.','Prioritise kitchen-inspec and kitchen-vcenter. Their released constraints exclude Kitchen 5. Track Cinc and transport fixes separately.'];
+let selected=-1;
+$('stamp').textContent='GitHub snapshot · '+data.stamp;
+const open=data.rows.filter(r=>r.state==='OPEN');
+$('cards').innerHTML=names.map((name,i)=>{
+const a=open.filter(r=>r.group===i), pass=a.filter(r=>r.ci==='SUCCESS').length, fail=a.filter(r=>r.ci==='FAILURE').length, other=a.length-pass-fail;
+return '<article style="--tone:'+['#07786c','#5466ad','#986627'][i]+'"><div class="tag">Epic 0'+(i+1)+'</div><h2>'+name+'</h2><div><strong>'+a.length+'</strong> open · '+a.filter(r=>r.isDraft).length+' draft</div><div class="bar" aria-hidden="true">'+[pass,fail,other].map((n,k)=>'<span style="flex:'+n+';background:'+['#218570','#cf5544','#bbc6cb'][k]+'"></span>').join('')+'</div><small>'+pass+' passed · '+fail+' failed · '+other+' pending or unknown</small><p>'+notes[i]+'</p><button aria-pressed="false" aria-label="Filter by '+name+'">View epic</button></article>'}).join('');
+function draw(){
+let f=$('filter').value,q=$('search').value.toLowerCase().trim();
+let rows=data.rows.filter(r=>(selected<0||r.group===selected)&&(f==='done'?r.state!=='OPEN':r.state==='OPEN'&&(f==='OPEN'||f===r.ci||f==='draft'&&r.isDraft||f==='review'&&!r.isDraft&&r.reviewDecision==='REVIEW_REQUIRED'))&&[r.ref,r.title,names[r.group],...r.failures.map(j=>j[0])].join(' ').toLowerCase().includes(q));
+$('count').textContent=rows.length+' of '+data.rows.length+' PRs';
+$('list').innerHTML='<div class="row head"><span>Repository</span><span>Change</span><span>Review</span><span>Checks ↗</span></div>'+ (rows.map(r=>{
+let parent=data.rows.find(p=>p.ref.split('#')[0]===r.ref.split('#')[0]&&p.headRefName===r.baseRefName);
+let status=r.state!=='OPEN'?r.state.toLowerCase():r.isDraft?'Draft':r.reviewDecision==='REVIEW_REQUIRED'?'Required':r.reviewDecision==='APPROVED'?'Approved':r.reviewDecision==='CHANGES_REQUESTED'?'Changes requested':'Open';
+return '<div class="row"><div>'+link(r.url,r.ref.replace(/^test-kitchen\//,''))+'<small>'+names[r.group]+'</small></div><div>'+esc(r.title.replace(/^\w+(\([^)]+\))?!?: /,''))+(parent?'<small>Based on '+link(parent.url,'#'+parent.ref.split('#')[1])+'</small>':'')+'</div><div>'+status+'</div><div class="ci '+(r.ci==='SUCCESS'?'pass':r.ci==='FAILURE'?'fail':'wait')+'">'+link(r.url+'/checks',({SUCCESS:'Passed',FAILURE:'Failed',NONE:'No checks',PENDING:'Pending'})[r.ci]||r.ci)+r.failures.map(([n,u])=>'<small>'+link(u,n)+'</small>').join('')+(r.cancelled?'<small>'+r.cancelled+' cancelled</small>':'')+'</div></div>'}).join('')||'<p style="padding:16px">No matching pull requests.</p>');
+}
+const buttons=[$('all'),...document.querySelectorAll('article button')];
+buttons.forEach((b,i)=>b.onclick=()=>{selected=i-1;buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+$('search').oninput=draw;$('filter').onchange=draw;
+['track','merged'].forEach((id,i)=>$(id).innerHTML=data.links[i].map(([url,t])=>link(url,url.split('/')[4]+' #'+url.split('/').pop()+(i?' · '+t:''))).join(' '));
+$('pack').innerHTML=['test-kitchen/2219','test-kitchen/2165','test-kitchen/2164','test-kitchen/2166','kitchen-parallels/55','kitchen-virtualbox/64','kitchen-utm/27','kitchen-ec2/725','kitchen-azurerm/376','kitchen-raw-image/3'].map(x=>link('https://github.com/test-kitchen/'+x.replace('/','/issues/'),x.replace('/',' #'))).join(' ');
+draw()
+</script></html>

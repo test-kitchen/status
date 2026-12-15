@@ -1,0 +1,266 @@
+{
+  "groups": [
+    [
+      "test-kitchen/test-kitchen#2222",
+      "test-kitchen/test-kitchen#2223",
+      "test-kitchen/kitchen-parallels#54",
+      "test-kitchen/kitchen-parallels#56",
+      "test-kitchen/kitchen-virtualbox#63",
+      "test-kitchen/kitchen-virtualbox#65",
+      "test-kitchen/kitchen-virtualbox#30",
+      "test-kitchen/kitchen-utm#39",
+      "test-kitchen/kitchen-raw-image#4",
+      "damacus/home-ops#4959",
+      "test-kitchen/kitchen-ec2#726",
+      "test-kitchen/kitchen-azurerm#375",
+      "test-kitchen/kitchen-azurerm#378",
+      "test-kitchen/kitchen-openstack#267",
+      "test-kitchen/kitchen-digitalocean#151",
+      "test-kitchen/kitchen-hetzner#18",
+      "test-kitchen/kitchen-google#181",
+      "test-kitchen/kitchen-docker#504",
+      "test-kitchen/kitchen-docker#505",
+      "test-kitchen/kitchen-docker#506",
+      "test-kitchen/kitchen-docker#507",
+      "test-kitchen/kitchen-docker#508"
+    ],
+    [
+      "test-kitchen/test-kitchen#2220",
+      "test-kitchen/test-kitchen#2195",
+      "test-kitchen/kitchen-cinc-auditor#35",
+      "test-kitchen/busser-serverspec#97",
+      "test-kitchen/kitchen-omnibus-chef#37",
+      "test-kitchen/kitchen-habitat#106",
+      "test-kitchen/kitchen-cinc#22",
+      "test-kitchen/kitchen-dsc#121",
+      "test-kitchen/kitchen-dokken#432",
+      "test-kitchen/kitchen-sync#2",
+      "test-kitchen/kitchen-vagrant#553",
+      "test-kitchen/kitchen-openstack#266"
+    ],
+    [
+      "inspec/kitchen-inspec#322",
+      "chef/kitchen-vcenter#196",
+      "cinc-project/cinc-cli#326",
+      "inspec/train#840",
+      "WinRb/winrm-fs#125",
+      "Tensibai/kitchen-scaleway#1",
+      "Tensibai/kitchen-scaleway#2",
+      "Tensibai/kitchen-scaleway#3"
+    ]
+  ],
+  "links": [
+    [
+      [
+        "https://github.com/test-kitchen/test-kitchen/issues/2167",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/dokken-images/issues/161",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-utm/issues/28",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/.github/issues/44",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-parallels/issues/38",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/workflow-testing-gem/issues/34",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-virtualbox/issues/60",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/docker-api-ng/issues/41",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-hetzner/issues/14",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-cinc-auditor/issues/33",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-cinc/issues/21",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-omnibus-chef/issues/36",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-habitat/issues/105",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-azurerm/issues/367",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-vro/issues/49",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-vra/issues/97",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/vmware-vra-gem/issues/113",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-dokken/issues/428",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-hyperv/issues/173",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-pester/issues/140",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-opennebula/issues/57",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-dsc/issues/120",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-google/issues/178",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-docker/issues/501",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-digitalocean/issues/146",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/guard-kitchen/issues/20",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-cloudstack/issues/68",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/busser-cucumber/issues/50",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/busser-rspec/issues/39",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/busser-serverspec/issues/96",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/busser-minitest/issues/77",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/busser-bats/issues/67",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/busser-bash/issues/31",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/busser/issues/88",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-openstack/issues/263",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-rackspace/issues/139",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-ec2/issues/718",
+        "Ruby 4 support"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-vagrant/issues/550",
+        "Ruby 4 support"
+      ]
+    ],
+    [
+      [
+        "https://github.com/test-kitchen/kitchen-ec2/pull/724",
+        "feat!: require Ruby 4.0"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-dokken/pull/431",
+        "ci: verify Dokken with Cinc Auditor on Ruby 4"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-virtualbox/pull/62",
+        "ci: require one final Ruby 4 check"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-parallels/pull/52",
+        "ci: require one final Ruby 4 check"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-opennebula/pull/60",
+        "ci: test on Ruby 4.0"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-hyperv/pull/176",
+        "ci: test on Ruby 4.0"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-digitalocean/pull/149",
+        "ci: test on Ruby 4.0"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-rackspace/pull/142",
+        "ci: test on Ruby 4.0"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-utm/pull/37",
+        "ci: require one final Ruby 4 check"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-hetzner/pull/17",
+        "ci: test on Ruby 4.0"
+      ],
+      [
+        "https://github.com/test-kitchen/.github/pull/47",
+        "fix: pin Cookstyle to Ruby 4.0"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-vra/pull/98",
+        "fix: support Test Kitchen 5 on Ruby 4"
+      ],
+      [
+        "https://github.com/test-kitchen/test-kitchen/pull/2168",
+        "feat!: Upgrade to Ruby 4"
+      ],
+      [
+        "https://github.com/test-kitchen/kitchen-utm/pull/29",
+        "ci: test kitchen-utm on Ruby 4"
+      ]
+    ]
+  ]
+}
